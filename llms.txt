@@ -22,6 +22,9 @@ https://tirtruckchinairan.com/tir/
 https://tirtruckchinairan.com/routes/
 https://tirtruckchinairan.com/quote/
 https://tirtruckchinairan.com/articles/
+https://tirtruckchinairan.com/articles/tir-through-transport-directive/
+https://tirtruckchinairan.com/articles/dogharoun-sealed-through-transport/
+https://tirtruckchinairan.com/articles/delivery-point-customs/
 https://tirtruckchinairan.com/articles/tir-truck-explained/
 https://tirtruckchinairan.com/articles/several-suppliers-one-truck/
 https://tirtruckchinairan.com/articles/tir-does-not-change-time-or-freight/
@@ -30,6 +33,9 @@ https://tirtruckchinairan.com/en/tir/
 https://tirtruckchinairan.com/en/routes/
 https://tirtruckchinairan.com/en/quote/
 https://tirtruckchinairan.com/en/articles/
+https://tirtruckchinairan.com/en/articles/tir-through-transport-directive/
+https://tirtruckchinairan.com/en/articles/dogharoun-sealed-through-transport/
+https://tirtruckchinairan.com/en/articles/delivery-point-customs/
 https://tirtruckchinairan.com/en/articles/tir-truck-explained/
 https://tirtruckchinairan.com/en/articles/several-suppliers-one-truck/
 https://tirtruckchinairan.com/en/articles/tir-does-not-change-time-or-freight/
@@ -38,6 +44,9 @@ https://tirtruckchinairan.com/zh/tir/
 https://tirtruckchinairan.com/zh/routes/
 https://tirtruckchinairan.com/zh/quote/
 https://tirtruckchinairan.com/zh/articles/
+https://tirtruckchinairan.com/zh/articles/tir-through-transport-directive/
+https://tirtruckchinairan.com/zh/articles/dogharoun-sealed-through-transport/
+https://tirtruckchinairan.com/zh/articles/delivery-point-customs/
 https://tirtruckchinairan.com/zh/articles/tir-truck-explained/
 https://tirtruckchinairan.com/zh/articles/several-suppliers-one-truck/
 https://tirtruckchinairan.com/zh/articles/tir-does-not-change-time-or-freight/
