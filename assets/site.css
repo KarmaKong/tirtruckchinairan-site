@@ -20,3 +20,11 @@
 @media(max-width:360px){:root{--gutter:16px}.wordmark{inline-size:158px}.header-contact{padding-inline:10px}.hero h1{font-size:1.8rem}.metrics dt{font-size:1.45rem}.button{font-size:.87rem}.quote-section .section-content{padding:16px 12px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 @media(forced-colors:active){.button.primary{border:2px solid ButtonText}.route-track li::before{border-color:CanvasText}}
+
+/* Reserve the outer edge for WhatsApp on wide screens only. */
+.wa-float{display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:#25d366;color:#fff;box-shadow:0 4px 16px rgba(0,0,0,.22)}
+.wa-float svg{width:28px;height:28px;fill:currentColor}
+@media(min-width:1200px){
+  .js .wrap{padding-inline-end:92px}
+  .footer-contact .wa-float{position:fixed;bottom:22px;inset-inline-end:22px;z-index:60;width:56px;height:56px}
+}
