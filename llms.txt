@@ -7,7 +7,7 @@
 
 - Mode / 模式: TIR truck, China → Iran. Hub-to-customs only: not door-to-door, not DDP. Import clearance and duties in Iran stay with the buyer. 只做仓到关 / 站到关，不做门到门、不做 DDP；伊朗进口清关与缴税由买方负责。
 - Exit crossings / 出境口岸: Wuqia and Khorgos (Xinjiang). No day counts are published for the Khorgos line. 乌恰与霍尔果斯；霍尔果斯线不写天数。
-- Entry into Iran / 伊朗入境口岸: Sarakhs. Entry is not the same as the point of delivery, and it is not a clearance point for us. 萨拉赫斯入境；入境口岸不等于交货地，也不等于我方清关地。
+- Entry into Iran / 伊朗入境口岸: Sarakhs or Lotfabad. Neither crossing is a delivery point. The buyer arranges import clearance. 萨拉赫斯或洛特法巴德入境；两处口岸都不是交付地，进口清关由买方安排。
 - Destination terminals / 目的地场站: West Tehran Customs (Gomrok Gharb), Aprin dry port, Mashhad Customs. 德黑兰西海关、Aprin 陆港、马什哈德海关。
 - Transit time / 时效: counted from the Wuqia crossing, direct truck currently 21–23 days to Tehran and 18–21 days to Mashhad; transshipment trailers 26–30 days to Tehran and 24–28 days to Mashhad. The domestic leg (China hub to Wuqia) is counted separately, about 7 days. These are current ranges, not guarantees. 自乌恰口岸起算：直达车目前 21–23 天到德黑兰、18–21 天到马什哈德；换装车 26–30 天到德黑兰、24–28 天到马什哈德。国内段另计约 7 天。均为当前运行区间，不作为时效承诺。
 - Equipment / 车型: 13.5 m curtain-side semi-trailer; one truck carries no more than 80 CBM and no more than 22 tonnes. Cargo above either limit is quoted as a second truck. 13.5 米篷布半挂；单车不超过 80 立方、22 吨；超限拆车报价。
