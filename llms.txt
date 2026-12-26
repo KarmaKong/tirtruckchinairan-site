@@ -28,6 +28,7 @@ https://tirtruckchinairan.com/articles/delivery-point-customs/
 https://tirtruckchinairan.com/articles/tir-truck-explained/
 https://tirtruckchinairan.com/articles/several-suppliers-one-truck/
 https://tirtruckchinairan.com/articles/tir-does-not-change-time-or-freight/
+https://tirtruckchinairan.com/articles/tir-trailer-side-loading-clearance/
 https://tirtruckchinairan.com/articles/routes-compare/
 https://tirtruckchinairan.com/en/articles/routes-compare/
 https://tirtruckchinairan.com/zh/articles/routes-compare/
@@ -84,6 +85,7 @@ https://tirtruckchinairan.com/en/articles/delivery-point-customs/
 https://tirtruckchinairan.com/en/articles/tir-truck-explained/
 https://tirtruckchinairan.com/en/articles/several-suppliers-one-truck/
 https://tirtruckchinairan.com/en/articles/tir-does-not-change-time-or-freight/
+https://tirtruckchinairan.com/en/articles/tir-trailer-side-loading-clearance/
 https://tirtruckchinairan.com/zh/
 https://tirtruckchinairan.com/zh/tir/
 https://tirtruckchinairan.com/zh/routes/
@@ -95,3 +97,4 @@ https://tirtruckchinairan.com/zh/articles/delivery-point-customs/
 https://tirtruckchinairan.com/zh/articles/tir-truck-explained/
 https://tirtruckchinairan.com/zh/articles/several-suppliers-one-truck/
 https://tirtruckchinairan.com/zh/articles/tir-does-not-change-time-or-freight/
+https://tirtruckchinairan.com/zh/articles/tir-trailer-side-loading-clearance/
